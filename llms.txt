@@ -1,0 +1,14 @@
+# SR-MPLS Labs
+
+> Hands-on SR-MPLS labs using virtual devices
+
+Hands-on Segment Routing with MPLS labels (SR-MPLS) lab exercises built with netlab
+(https://netlab.tools/). Every page is available as Markdown (the URLs listed below).
+The lab exercises are currently described in ipSpace.net blog posts linked from the
+home page; the lab topologies are in the SR-MPLS workshop GitHub repository
+(https://github.com/ipspace/SR-workshop).
+
+## Overview
+
+- [Overview](https://sr-mpls.bgplabs.net/index.md): Hands-on SR-MPLS lab exercises built with netlab: SR-MPLS with IS-IS and OSPF, dual-stack and multivendor SR-MPLS, and MPLS services over an SR-MPLS core.
+- [About](https://sr-mpls.bgplabs.net/99-about.md): How the Open-Source SR-MPLS Configuration Labs project started, and how to contribute.
